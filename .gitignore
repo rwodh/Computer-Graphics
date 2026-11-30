@@ -5,3 +5,10 @@
 build/
 *.o
 outDebug*
+
+# Compiled programs (Windows builds are published as a GitHub Release instead)
+*.exe
+*.dll
+
+# Submission archive (same code as the repo)
+*.zip

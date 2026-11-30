@@ -7,9 +7,11 @@ Six OpenGL / freeglut programs on animation, AR, fractals and 3D model viewing.
 
 ## Quick start (Windows)
 
-You don't need to install anything. **Double-click any `.exe`** in this folder.
+You don't need to install anything:
 
-> Keep `libfreeglut.dll` in the same folder as the `.exe` files. The programs will not start without it.
+1. Download **Computer-Graphics-Windows.zip** from the [latest release](https://github.com/rwodh/Computer-Graphics/releases/latest).
+2. Unzip it and open the `assignment` folder.
+3. **Double-click any `.exe`**. Each program is standalone, so no DLLs are needed.
 
 ## Programs
 
@@ -36,14 +38,13 @@ You don't need to install anything. **Double-click any `.exe`** in this folder.
 
 ```
 CG_Assignment_Codes/
-├── q1_animation_process.cpp / .exe
-├── q2_twelve_principles.cpp / .exe
-├── q3_animation_framework.cpp / .exe
-├── q4_ar_filter.cpp / .exe
-├── q5_fractal_generator.cpp / .exe
-├── q6_model_viewer.cpp / .exe
+├── q1_animation_process.cpp
+├── q2_twelve_principles.cpp
+├── q3_animation_framework.cpp
+├── q4_ar_filter.cpp
+├── q5_fractal_generator.cpp
+├── q6_model_viewer.cpp
 ├── vase.obj            sample model for Q6
-├── libfreeglut.dll     needed by the .exe files
 └── README.md
 ```
 
@@ -64,6 +65,10 @@ CG_Assignment_Codes/
    ```powershell
    foreach ($f in Get-ChildItem q*.cpp) { g++ $f.Name -o "$($f.BaseName).exe" -lfreeglut -lglu32 -lopengl32 }
    ```
+4. To build a **standalone** `.exe` that runs on any Windows PC without DLLs (this is how the release files are built):
+   ```
+   g++ -O2 -DFREEGLUT_STATIC q1_animation_process.cpp -o q1_animation_process.exe -static -lfreeglut -lopengl32 -lglu32 -lgdi32 -lwinmm
+   ```
 
 ### Linux
 
@@ -77,4 +82,4 @@ Q3 needs C++14 or newer. Current GCC uses C++14 or newer by default.
 ### Troubleshooting
 
 - **`GL/freeglut.h: No such file or directory`**: the compiler can't find freeglut. Use the MSYS2 `g++` above. The *graphics-h-compiler* VS Code extension's Run button won't work for these programs, because it only supports `graphics.h` (WinBGI).
-- **`libfreeglut.dll was not found`** when starting an `.exe`: copy `libfreeglut.dll` into the same folder as the `.exe`.
+- **`libfreeglut.dll` / `libstdc++-6.dll` / `libwinpthread-1.dll` was not found** when starting an `.exe` you built yourself outside the MSYS2 shell: build it with the standalone command in step 4, or copy those DLLs from `C:\msys64\mingw64\bin` next to the `.exe`.

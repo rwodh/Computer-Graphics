@@ -9,7 +9,7 @@ This repo holds all my work for the Computer Graphics course: the weekly lab pro
 
 | Section | What's inside |
 |---------|---------------|
-| [Assignment: OpenGL programs](CG_Assignment_Codes/) | 6 freeglut programs on animation, AR, fractals and 3D model viewing. Ready-to-run `.exe` files are included. |
+| [Assignment: OpenGL programs](CG_Assignment_Codes/) | 6 freeglut programs on animation, AR, fractals and 3D model viewing. Ready-to-run Windows builds are on the [Releases page](https://github.com/rwodh/Computer-Graphics/releases/latest). |
 | [Lab programs](#lab-programs) | Lab 1–10: line, circle, fill and transformation algorithms using `graphics.h` |
 | [Projects](#projects) | My larger course projects, each in its own repository |
 | [Project ideas](project%20ideas/) | Concept images from project planning |
@@ -34,7 +34,7 @@ See the [assignment README](CG_Assignment_Codes/README.md) for full details and 
 | Q5 | [q5_fractal_generator](CG_Assignment_Codes/q5_fractal_generator.cpp) | Koch snowflake, Barnsley fern, Mandelbrot set |
 | Q6 | [q6_model_viewer](CG_Assignment_Codes/q6_model_viewer.cpp) | Wavefront OBJ 3D model viewer |
 
-On Windows, open `CG_Assignment_Codes/` and double-click any `.exe`.
+**Try them on Windows without compiling:** download `Computer-Graphics-Windows.zip` from the [latest release](https://github.com/rwodh/Computer-Graphics/releases/latest), unzip it, and double-click any `.exe` in the `assignment` folder. They're standalone, so no DLLs are needed.
 
 ## Lab programs
 
@@ -53,7 +53,7 @@ These use the classic `graphics.h` (WinBGI) library. Most labs come in two versi
 | 9 | 2D transformations | [Basic (translate, rotate, scale)](CG_Lab9_2D_Basic_Transformations.cpp) · [Geometric](CG_Lab9_2D_Geometric_Transformations.cpp) |
 | 10 | 2D shearing | [CG_Lab10_2D_Shearing_Transformation.cpp](CG_Lab10_2D_Shearing_Transformation.cpp) |
 
-Labs 7, 8 and 10 include pre-built `.exe` files.
+Pre-built `.exe` files for labs 7, 8 and 10 are in the `labs` folder of the same [release](https://github.com/rwodh/Computer-Graphics/releases/latest) download.
 
 ### Building the labs
 
